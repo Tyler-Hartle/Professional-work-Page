@@ -117,7 +117,7 @@
     .cert-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
     .pill{border:1px solid var(--line-soft);border-radius:10px;background:rgba(5,20,39,.75);padding:12px;display:flex;align-items:center;gap:9px;min-height:54px;color:#dceeff}
     .pill strong{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:rgba(18,185,255,.12);color:var(--blue)}
-    .bottom-nav{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:14px}
+    .bottom-nav{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:14px}
     .bottom-nav a{border:1px solid var(--line-soft);border-radius:12px;background:rgba(5,20,39,.78);padding:12px 10px;display:flex;gap:9px;align-items:center;justify-content:center;text-align:center;color:#d8ecfb;min-height:58px}
     .bottom-nav a:hover,.bottom-nav a.active{border-color:var(--blue);box-shadow:0 0 18px rgba(18,185,255,.3);color:#fff}
     .bottom-nav span:first-child{color:var(--blue);font-size:1.25rem}
@@ -149,6 +149,36 @@
     .side-tile{display:grid;grid-template-columns:54px 1fr;gap:12px;align-items:center;border:1px solid var(--line);border-radius:14px;background:rgba(4,18,36,.82);padding:14px}
     .side-tile h3{font-size:1.05rem;color:var(--blue);margin-bottom:4px}
     .side-tile p{margin:0;color:#c9dfef;line-height:1.35}
+
+    .about-long{grid-template-columns:72px 1fr;padding:20px 22px}
+    .about-copy{display:grid;gap:12px}
+    .about-copy p{margin:0;color:#d7eafd;line-height:1.62}
+    .about-points{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:4px}
+    .about-point{border:1px solid var(--line-soft);border-radius:12px;background:rgba(4,18,36,.62);padding:12px;color:#dcefff;line-height:1.35}
+    .about-point strong{display:block;color:var(--blue);font-size:.9rem;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+    .learning-teaser{padding:18px 22px;display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:18px;align-items:center}
+    .learning-teaser p{color:#cfe5f5;line-height:1.55;margin:.4rem 0 1rem}
+    .glow-button{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;background:rgba(18,185,255,.12);padding:11px 16px;color:#f4fbff;font-weight:800;box-shadow:0 0 18px rgba(18,185,255,.18)}
+    .glow-button:hover,.glow-button:focus-visible{background:rgba(18,185,255,.22);box-shadow:0 0 28px rgba(18,185,255,.35)}
+    .book-mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .book-mini{border:1px solid var(--line-soft);border-radius:12px;background:rgba(5,20,39,.72);padding:12px;min-height:78px}
+    .book-mini strong{display:block;color:#fff;line-height:1.2}
+    .book-mini span{color:var(--blue);font-size:.82rem}
+    .bookcase-panel{padding:26px 30px}
+    .bookcase-intro{color:#d2e8f7;line-height:1.6;margin:0 0 18px;max-width:980px}
+    .book-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}
+    .book-card{border:1px solid rgba(18,185,255,.28);border-radius:16px;background:rgba(5,20,39,.72);padding:16px;box-shadow:inset 0 0 18px rgba(18,185,255,.035);position:relative;overflow:hidden}
+    .book-card:before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:linear-gradient(var(--blue),var(--blue2));opacity:.85}
+    .book-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:8px}
+    .book-card h3{font-size:1.1rem;line-height:1.25;color:#fff;margin:0}
+    .book-author{color:#91d8ff;font-size:.9rem;margin:.25rem 0 .65rem}
+    .book-card p{margin:0;color:#dcecff;line-height:1.48}
+    .book-tag{display:inline-flex;white-space:nowrap;border:1px solid var(--line-soft);border-radius:999px;background:rgba(18,185,255,.12);color:var(--blue);font-size:.78rem;font-weight:800;padding:6px 9px}
+    .book-status{display:inline-flex;margin-top:12px;border:1px solid rgba(57,224,142,.45);border-radius:999px;background:rgba(57,224,142,.08);color:#a6ffd0;font-size:.78rem;font-weight:800;padding:6px 9px}
+    .book-side{display:grid;gap:12px;align-content:start}
+    .book-count{font-size:3.2rem;line-height:1;color:#fff;font-weight:900;letter-spacing:-.06em}
+    .book-filter-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+    .book-filter-row span{border:1px solid var(--line-soft);border-radius:999px;background:rgba(5,20,39,.7);padding:7px 10px;color:#cfe5f5;font-size:.86rem}
     .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
     @media (max-width:1100px){
       .home-grid,.case-grid,.tools-layout{grid-template-columns:1fr}
@@ -157,6 +187,9 @@
       .highlights{grid-column:auto}
       .cert-grid{grid-template-columns:repeat(3,1fr)}
       .tool-grid{grid-template-columns:repeat(2,1fr)}
+      .learning-teaser{grid-template-columns:1fr}
+      .about-points{grid-template-columns:1fr}
+      .book-grid{grid-template-columns:1fr}
     }
     @media (max-width:740px){
       .site-shell{width:min(100% - 18px, var(--max));margin-top:9px}
@@ -175,7 +208,9 @@
       .job-body{padding:0 14px 16px 14px}
       .sidebar{grid-template-columns:1fr}
       .profile-card{max-width:none}
-      .cert-grid,.tool-grid{grid-template-columns:1fr}
+      .cert-grid,.tool-grid,.book-grid{grid-template-columns:1fr}
+      .learning-teaser,.about-long{grid-template-columns:1fr}
+      .book-mini-grid{grid-template-columns:1fr}
       .bottom-nav{grid-template-columns:repeat(2,1fr);position:sticky;bottom:0;z-index:10;background:rgba(1,5,13,.85);padding:8px;border-radius:14px;backdrop-filter:blur(10px)}
       .case-panel,.tools-panel{padding:18px}
       .metric-stack{grid-template-columns:1fr}
@@ -190,7 +225,7 @@
     <p class="role-line">Customer Success Manager | Technical Account Manager | IT Professional</p>
     <ul class="contact-list" aria-label="Contact links">
       <li><a href="mailto:tyler.w.hartle@gmail.com"><span class="mini-icon">✉</span><span>tyler.w.hartle@gmail.com</span></a></li>
-      <li><a href="https://www.linkedin.com/in/tyler-hartle-801m1019/"><span class="mini-icon">in</span><span>linkedin.com/in/tyler-hartle-801m1019</span></a></li>
+      <li><a href="https://linkedin.com/in/tylerhartle"><span class="mini-icon">in</span><span>linkedin.com/in/tylerhartle</span></a></li>
       <li><a href="https://github.com/tylerhartle"><span class="mini-icon">GH</span><span>github.com/tylerhartle</span></a></li>
       <li><a href="https://t-why.us"><span class="mini-icon">T</span><span>t-why.us</span></a></li>
       <li><span class="mini-icon">⌖</span><span>SLC, UT</span></li>
@@ -201,23 +236,102 @@
     <section class="page active" id="home-page" data-page="home">
       <div class="home-grid">
         <div class="main-column">
-          <section class="about-card section-card" id="about-me">
+          <section class="about-card about-long section-card" id="about-me">
             <div class="circle-icon">◎</div>
-            <div><h2 class="section-title">About Me</h2><p>Customer success and IT professional with experience spanning enterprise account management, technical support, operations, and team leadership. Known for solving complex customer issues, coordinating cross-functional teams, improving processes, and turning at-risk situations into growth. Strong foundation in SaaS/PaaS, troubleshooting, documentation, and customer experience, with ongoing studies in Computer Science and cloud technologies.</p></div>
+            <div class="about-copy">
+              <h2 class="section-title">About Me</h2>
+              <p>I am a customer success and IT professional with a career built across enterprise account management, technical support, operations, training, and team leadership. My strongest work has happened where customer experience, technical problem solving, and business outcomes overlap.</p>
+              <p>I started by learning how to solve customer problems from the ground up in technical support. That foundation taught me how to listen carefully, document the right details, explain complex issues clearly, and stay calm when customers needed fast answers. I later carried that same troubleshooting mindset into enterprise account management, where I managed high-value portfolios, supported renewals, coordinated cross-functional teams, and helped turn complex customer challenges into measurable growth.</p>
+              <p>My background includes SaaS and PaaS adoption, MDM and IoT environments, billing and workflow recovery, stakeholder communication, QBR preparation, Salesforce tracking, escalation management, and process improvement. I am also continuing to build technical depth through Computer Science coursework, cloud fundamentals, Linux, SQL, AI tools, and hands-on coding projects.</p>
+              <div class="about-points">
+                <div class="about-point"><strong>Customer Success</strong>Retention, renewals, roadmap building, executive communication, and value realization.</div>
+                <div class="about-point"><strong>Technical Support</strong>Troubleshooting, ticketing, documentation, escalation support, and user enablement.</div>
+                <div class="about-point"><strong>Growth Mindset</strong>Cloud study, AI tools, coding projects, communication skills, and continuous learning.</div>
+              </div>
+            </div>
           </section>
           <section class="timeline-wrap section-card" id="career-timeline">
             <div class="rail"><span>TIMELINE</span></div>
             <div class="timeline">
-              <article class="job-card open">
-                <button class="job-head" type="button"><div class="company-mark">a<small>Amazon</small></div><div><h3 class="job-title">Amazon</h3><p class="job-sub">1 yr 9 mos</p></div><span class="chev">⌃</span></button>
+              <article class="job-card">
+                <button class="job-head" type="button"><div class="company-mark">a<small>Amazon</small></div><div><h3 class="job-title">Amazon</h3><p class="job-sub">1 yr 9 mos</p></div><span class="chev">⌄</span></button>
                 <div class="job-body">
-                  <div class="role-block"><h4>Help Desk Support Technician</h4><div class="role-meta">Full-time | May 2026 – Present · 2 mos | Salt Lake City, UT · On-site</div><ul><li>Provided Tier 1 support for hardware/software, account access, passwords, MFA, printers, and connectivity.</li><li>Resolved and documented tickets, escalating complex issues when needed.</li><li>Assisted users with Windows devices, software setup, peripherals, and basic networking.</li><li>Communicated clearly with non-technical users and built foundational IT support skills.</li></ul></div>
-                  <div class="role-block"><h4>Package Handler</h4><div class="role-meta">Part-time | Oct 2024 – May 2026 · 1 yr 8 mos</div><ul><li>Processed, scanned, sorted, staged, and loaded packages in a high-volume warehouse.</li><li>Worked across inbound, outbound, staging, dock, and trailers with strict productivity and accuracy standards.</li><li>Became a Training Ambassador and trained new associates on safety, quality, and operational workflows.</li><li>PIT certified and TDR certified; supported trailer dock procedures and communicated workflow issues to leadership.</li><li>Maintained high safety standards around conveyors, carts, pallets, trailers, and equipment.</li></ul></div>
+                  <div class="role-block">
+                    <h4>Help Desk Support Technician</h4>
+                    <div class="role-meta">Full-time | May 2026 – Present · 2 mos | Salt Lake City, Utah, United States · On-site</div>
+                    <ul>
+                      <li>Provided Tier 1 technical support for hardware, software, account access, password, MFA, printer, and connectivity issues.</li>
+                      <li>Resolved and documented help desk tickets while escalating complex issues to senior technicians when needed.</li>
+                      <li>Assisted users with Windows devices, software setup, peripheral troubleshooting, and basic network support.</li>
+                      <li>Communicated clearly with non-technical users to troubleshoot issues and deliver a positive support experience.</li>
+                      <li>Built foundational experience in IT support, ticket management, troubleshooting, documentation, and customer service.</li>
+                    </ul>
+                  </div>
+                  <div class="role-block">
+                    <h4>Package Handler</h4>
+                    <div class="role-meta">Part-time | Oct 2024 – May 2026 · 1 yr 8 mos</div>
+                    <ul>
+                      <li>Processed, scanned, sorted, staged, and loaded packages in a fast-paced warehouse environment while meeting daily productivity, safety, and accuracy expectations.</li>
+                      <li>Handled high-volume package flow across inbound, outbound, staging, dock, and trailer areas while maintaining proper scan compliance and shipment accuracy.</li>
+                      <li>Operated in physically demanding roles requiring continuous lifting, moving, sorting, palletizing, wrapping, and staging of packages, carts, and freight.</li>
+                      <li>Became a Training Ambassador by consistently meeting performance standards, demonstrating strong process knowledge, and being trusted to train new associates on safety, quality, and operational workflows.</li>
+                      <li>Trained and coached new hires on package handling, scanning procedures, staging standards, safety expectations, workflow efficiency, and proper use of warehouse equipment.</li>
+                      <li>Supported new associate onboarding by explaining standard work, answering process questions, correcting errors in real time, and helping team members build confidence on the floor.</li>
+                      <li>PIT certified and trained to safely operate powered industrial equipment in accordance with Amazon safety procedures and warehouse operating standards.</li>
+                      <li>TDR certified and trusted to support trailer dock and release procedures, including dock safety checks, trailer readiness, communication, and compliance with loading/unloading standards.</li>
+                      <li>Assisted with trailer loading and unloading while maintaining safe dock practices, proper freight placement, and awareness of trailer/cart movement.</li>
+                      <li>Identified workflow issues, package flow delays, staging problems, and safety risks, then communicated concerns to leadership to help improve daily operations.</li>
+                      <li>Maintained a strong safety record while working around conveyors, carts, pallets, dock doors, trailers, PIT equipment, and high-volume package movement.</li>
+                    </ul>
+                  </div>
                 </div>
               </article>
-              <article class="job-card open"><button class="job-head" type="button"><div class="company-mark">VZ<small>Business</small></div><div><h3 class="job-title">Verizon Business</h3><p class="job-sub">Customer Success Manager | May 2018 – Sep 2024 · 6 yrs 5 mos | Hybrid</p></div><span class="chev">⌄</span></button><div class="job-body"><ul><li>Managed 18 enterprise accounts representing over $24M in annual revenue.</li><li>Remediated a churn-risk account by auditing purchase-order and billing workflows, returning $40K in credits, securing a renewal, and doubling the account.</li><li>Generated $1.5M in net-new platform revenue while reducing client operational waste by $2.5M annually through PaaS migration.</li><li>Led deployment of centralized collaboration tools, increasing productivity by 30%, adding $500K in ARR, and expanding service lines by 30%.</li><li>Coordinated with engineering, sales support, operations, billing, and customer stakeholders to resolve workflow and provisioning issues.</li><li>Managed up to 700 complex support cases per month and used Salesforce for pipeline accuracy and SLA tracking.</li></ul></div></article>
-              <article class="job-card open"><button class="job-head" type="button"><div class="company-mark">VZ<small>Wireless</small></div><div><h3 class="job-title">Verizon Wireless</h3><p class="job-sub">Technical Support Representative | 2014 – 2018 · 4 yrs | On-site</p></div><span class="chev">⌄</span></button><div class="job-body"><ul><li>Served as a Tier 2 escalation point for advanced device, network, VPN, and MDM issues.</li><li>Maintained 95%+ first-contact resolution across private networks, VPNs, mobile directories, and device issues.</li><li>Passed 168 consecutive customer surveys, with 99% resolution rate and 4.8/5 NPR score.</li><li>Acted as subject-matter expert and floor support; mentored new hires during nesting.</li><li>Tested and validated new software/hardware deployments to ensure stability and performance.</li></ul></div></article>
-              <article class="job-card open"><button class="job-head" type="button"><div class="company-mark">ACS</div><div><h3 class="job-title">ACS Group</h3><p class="job-sub">Customer Service Representative / Supervisor | 2010 – 2013 · 3 yrs | On-site</p></div><span class="chev">⌄</span></button><div class="job-body"><ul><li>Led and coached a 15-member Tier 1 support team, consistently meeting SLA targets.</li><li>Managed escalated technical issues while maintaining high client satisfaction and SLA compliance.</li><li>Built and maintained a technical knowledge base, reducing repeat incidents by 20% and decreasing average handle time.</li><li>Monitored KPIs, SLAs, and ticket volume, providing targeted coaching that improved team productivity by ~15%.</li><li>Trained and onboarded new hires on systems, tools, and support processes.</li></ul></div></article>
+              <article class="job-card">
+                <button class="job-head" type="button"><div class="company-mark">VZ<small>Business</small></div><div><h3 class="job-title">Verizon Business</h3><p class="job-sub">Customer Success Manager | May 2018 – Sep 2024 · 6 yrs 5 mos | Salt Lake City, Utah, United States · Hybrid</p></div><span class="chev">⌄</span></button>
+                <div class="job-body">
+                  <ul>
+                    <li><strong>Enterprise Portfolio Turnaround:</strong> Remediated a churn-risk account stalled by a multi-year mismatch in the purchase order workflow. Led 20+ cross-functional alignment sessions to execute a technical audit, returned $40,000 in unapplied credits, secured a competitive contract renewal, and expanded the account by 100% to capture $2M+ in annual recurring revenue.</li>
+                    <li><strong>Large-Scale PaaS Migration:</strong> Generated $1.5M in net-new platform revenue while reducing client operational waste by $2.5M annually.</li>
+                    <li><strong>SaaS Adoption & Value Realization:</strong> Championed the deployment of a centralized workspace collaboration platform for an enterprise client with highly fragmented data environments. Enabled a 15% increase in operational productivity by reclaiming lost search-and-retrieval time, adding $500,000 in annual recurring revenue and securing a 30% expansion in service.</li>
+                    <li><strong>Strategic Account Planning & Revenue Protection:</strong> Developed and executed account prioritization strategies for a high-stakes portfolio of 18 enterprise accounts representing $24M+ in annual revenue, protecting core revenue while maintaining a client portfolio that included Fortune 50 organizations.</li>
+                    <li><strong>Cross-Functional Solution Coordination:</strong> Partnered closely with cross-functional engineering, sales support, and web development teams to identify and remediate manual provisioning workflow bottlenecks, successfully moving legacy client processes into automated digital self-service platforms.</li>
+                    <li><strong>Operational Revenue Growth & Enablement:</strong> Transitioned enterprise customer portfolios from manual, high-touch support structures to digital business platforms, reducing internal team administrative ticket volume by over 250 cases per month while driving stronger customer enablement.</li>
+                    <li><strong>Pipeline & Forecast Data Accuracy:</strong> Directed high-volume account operations, up to 700 complex enterprise support cases and platform service metrics monthly; utilized Salesforce CRM to maintain pipeline accuracy, track escalation pathways, and preserve strict SLA visibility.</li>
+                  </ul>
+                  <p class="role-meta">Skills: Business Process Improvement, Communication, Account Management, Salesforce, SaaS/PaaS, IoT, MDM, Renewal Planning, Escalation Management, Customer Success.</p>
+                </div>
+              </article>
+              <article class="job-card">
+                <button class="job-head" type="button"><div class="company-mark">VZ<small>Wireless</small></div><div><h3 class="job-title">Verizon Wireless</h3><p class="job-sub">Technical Support Representative | Full-time | 2014 – 2018 · 4 yrs | West Valley City, Utah, United States · On-site</p></div><span class="chev">⌄</span></button>
+                <div class="job-body">
+                  <ul>
+                    <li>Served as a Tier 2 escalation point for advanced connectivity and VPN issues, achieving 95%+ first-contact resolution and reducing repeat incidents by approximately 20%.</li>
+                    <li>Troubleshot complex technical incidents across enterprise environments, decreasing average downtime by approximately 15–25%.</li>
+                    <li>Piloted and implemented new ticketing and monitoring tools, improving workflow efficiency and reducing response times by approximately 18%.</li>
+                    <li>Acted as escalation point for advanced device, network, and connectivity issues across enterprise customers.</li>
+                    <li>Troubleshot mobile devices, network access issues, and VPN-related connectivity problems.</li>
+                    <li>Handled ticket queues and incident tracking systems, improving response and resolution times.</li>
+                    <li>Supported device activation, provisioning, and network configuration issues.</li>
+                    <li>Tested and validated new devices and system updates to ensure deployment readiness.</li>
+                    <li>Delivered step-by-step technical support to end users, improving first-contact resolution to 95%+.</li>
+                    <li>Tested and validated new software and hardware deployments, ensuring stability, performance, and minimal disruption to production environments.</li>
+                  </ul>
+                  <p class="role-meta">Skills: Information Technology, Network Troubleshooting, VPN, MDM, Device Support, Ticketing, Customer Escalations.</p>
+                </div>
+              </article>
+              <article class="job-card">
+                <button class="job-head" type="button"><div class="company-mark">ACS</div><div><h3 class="job-title">ACS Group</h3><p class="job-sub">Customer Service Representative / Supervisor | Full-time | 2010 – 2013 · 3 yrs | Salt Lake City, Utah, United States · On-site</p></div><span class="chev">⌄</span></button>
+                <div class="job-body">
+                  <ul>
+                    <li>Led and coached a 15-member Tier 1 support team, consistently meeting SLA targets and improving overall service delivery performance.</li>
+                    <li>Managed escalated technical issues, ensuring timely resolution while maintaining high client satisfaction and SLA compliance.</li>
+                    <li>Built and maintained a technical knowledge base, reducing repeat incidents by 20% and decreasing average handle time.</li>
+                    <li>Monitored team performance metrics including KPIs, SLAs, and ticket volume, providing targeted coaching that improved team productivity by approximately 15%.</li>
+                    <li>Trained and onboarded new hires on systems, tools, and support processes, improving ramp-up time and team readiness.</li>
+                    <li>Acted as a point of escalation for complex issues, assisting team members with advanced troubleshooting and resolution strategies.</li>
+                  </ul>
+                </div>
+              </article>
             </div>
           </section>
         </div>
@@ -230,6 +344,7 @@
             <a class="highlight-card" href="#case-collab"><div class="circle-icon" style="color:var(--blue2)">↗</div><div><div class="metric">30% productivity gain | $500K ARR | 30% expansion</div><span class="read-more">Read case study →</span></div></a>
             <a class="highlight-card" href="#case-support"><div class="circle-icon">🛡</div><div><div class="metric">95%+ first-contact resolution</div><span class="read-more">Read case study →</span></div></a>
             <a class="highlight-card" href="#case-ops"><div class="circle-icon" style="color:var(--orange)">▱</div><div><div class="metric">Training Ambassador | PIT & TDR certified</div><span class="read-more">Read case study →</span></div></a>
+            <a class="highlight-card" href="#bookcase"><div class="circle-icon">📚</div><div><div class="metric">Listed Books | 10 showcase learning titles</div><span class="read-more">Open bookcase →</span></div></a>
           </section>
         </aside>
       </div>
@@ -271,6 +386,37 @@
 
     
   </main>
+  
+    <section class="page" id="bookcase-page" data-page="bookcase">
+      <div class="case-grid">
+        <article class="bookcase-panel section-card">
+          <p class="breadcrumb"><a href="#home">Career Highlights</a><span>/</span><span>Listed Books</span></p>
+          <h2 class="case-title">Listed Books</h2>
+          <p class="case-subtitle">Books, frameworks, and study materials that support leadership, customer success, communication, technical growth, cloud fundamentals, and long-term career development.</p>
+          <p class="bookcase-intro">This bookcase is designed to show active learning. Each title connects to a skill I use professionally: building trust, communicating clearly, preparing for interviews, leading teams, improving customer conversations, and growing toward cloud and technical roles.</p>
+          <div class="book-filter-row" aria-label="Book categories"><span>Leadership</span><span>Customer Success</span><span>Communication</span><span>Career Growth</span><span>Cloud</span><span>Technical Growth</span></div>
+          <div class="book-grid">
+            <article class="book-card"><div class="book-top"><h3>How to Win Friends and Influence People</h3><span class="book-tag">Relationship Building</span></div><div class="book-author">Dale Carnegie</div><p>Shows relationship-building, influence, customer success, and leadership mindset.</p><span class="book-status">Showcase Pick</span></article>
+            <article class="book-card"><div class="book-top"><h3>Talk Like TED</h3><span class="book-tag">Presentation</span></div><div class="book-author">Carmine Gallo</div><p>Shows you are working on presentation skills, storytelling, and executive communication.</p><span class="book-status">Showcase Pick</span></article>
+            <article class="book-card"><div class="book-top"><h3>So Good They Can’t Ignore You</h3><span class="book-tag">Career Growth</span></div><div class="book-author">Cal Newport</div><p>Shows career discipline, skill-building, and long-term professional growth.</p><span class="book-status">Showcase Pick</span></article>
+            <article class="book-card"><div class="book-top"><h3>Think Fast Talk Smart</h3><span class="book-tag">Communication</span></div><div class="book-author">Matt Abrahams</div><p>Shows interview readiness, quick thinking, and strong verbal communication.</p><span class="book-status">Showcase Pick</span></article>
+            <article class="book-card"><div class="book-top"><h3>Emotional Intelligence Explained</h3><span class="book-tag">EQ</span></div><div class="book-author">C.K. Murray</div><p>Shows people awareness, conflict handling, and leadership maturity.</p><span class="book-status">Showcase Pick</span></article>
+            <article class="book-card"><div class="book-top"><h3>Leadership Mindset 2.0</h3><span class="book-tag">Leadership</span></div><div class="book-author">R. Michael Anderson</div><p>Shows growth into leadership, coaching, and team development.</p><span class="book-status">Showcase Pick</span></article>
+            <article class="book-card"><div class="book-top"><h3>How to Talk to Anyone</h3><span class="book-tag">Networking</span></div><div class="book-author">Leil Lowndes</div><p>Shows networking, social confidence, and client-facing communication.</p><span class="book-status">Showcase Pick</span></article>
+            <article class="book-card"><div class="book-top"><h3>The Communication Book</h3><span class="book-tag">Meetings</span></div><div class="book-author">Mikael Krogerus</div><p>Shows practical communication improvement for meetings, customers, and teams.</p><span class="book-status">Showcase Pick</span></article>
+            <article class="book-card"><div class="book-top"><h3>AWS Certified Cloud Practitioner Study Guide</h3><span class="book-tag">Cloud</span></div><div class="book-author">Ben Piper</div><p>Shows cloud career direction and AWS foundation work.</p><span class="book-status">Showcase Pick</span></article>
+            <article class="book-card"><div class="book-top"><h3>Cloud Engineering for Beginners</h3><span class="book-tag">Technical Growth</span></div><div class="book-author">Nenne Adaora Nwodo</div><p>Shows technical growth toward cloud, IT, and engineering roles.</p><span class="book-status">Showcase Pick</span></article>
+          </div>
+        </article>
+        <aside class="book-side">
+          <div class="side-tile"><span class="circle-icon">📚</span><div><h3>Best 10</h3><p><span class="book-count">10</span> titles selected to show communication, leadership, career growth, and technical direction.</p></div></div>
+          <div class="side-tile"><span class="circle-icon">🎤</span><div><h3>Communication Focus</h3><p>Presentation, executive communication, interviews, customer conversations, and networking.</p></div></div>
+          <div class="side-tile"><span class="circle-icon">☁</span><div><h3>Technical Direction</h3><p>AWS fundamentals and cloud engineering study connect the page to your IT and cloud goals.</p></div></div>
+          <div class="side-tile"><span class="circle-icon">↗</span><div><h3>Growth Signal</h3><p>This section shows that the portfolio is active, personal, and built around continuous improvement.</p></div></div>
+        </aside>
+      </div>
+    </section>
+
   <nav class="bottom-nav" aria-label="Site navigation">
     <a href="#home" data-nav="home"><span>←</span><span>Back to<br>Career Highlights</span></a>
     <a href="#home" data-nav="home"><span>◎</span><span>About Me</span></a>
@@ -303,6 +449,7 @@ function route() {
   document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
   const oldCase = document.getElementById('case-page'); if (oldCase) oldCase.remove();
   if (hash === 'software-tools') document.getElementById('software-tools-page').classList.add('active');
+  else if (hash === 'bookcase') document.getElementById('bookcase-page').classList.add('active');
   else if (CASES[hash]) renderCase(hash);
   else document.getElementById('home-page').classList.add('active');
   document.querySelectorAll('.bottom-nav a').forEach(a=>a.classList.toggle('active', a.getAttribute('href') === '#'+hash || (hash==='home' && a.dataset.nav==='home')));
