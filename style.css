@@ -1,0 +1,78 @@
+/* Tyler Hartle Standalone Professional Page */
+:root {
+  --bg: #08111f; --panel: #101d31; --card: #ffffff; --text: #f8fbff; --ink: #122033;
+  --muted: #c6d3e1; --blue: #2f80ed; --cyan: #28d7ff; --gold: #f8c14a;
+  --line: rgba(255,255,255,.14); --shadow: 0 18px 42px rgba(0,0,0,.28); --radius: 24px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--text);
+  background: radial-gradient(circle at top left, rgba(47,128,237,.25), transparent 30%),
+              radial-gradient(circle at top right, rgba(40,215,255,.16), transparent 28%),
+              linear-gradient(180deg, #08111f 0%, #0e1b2d 55%, #07101c 100%);
+}
+a { color: inherit; }
+.site-header {
+  position: sticky; top: 0; z-index: 20; display: flex; justify-content: space-between; align-items: center; gap: 18px;
+  padding: 14px clamp(16px, 4vw, 46px); background: rgba(8,17,31,.88); border-bottom: 1px solid var(--line); backdrop-filter: blur(12px);
+}
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.brand-mark { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 16px; background: linear-gradient(135deg, var(--blue), var(--cyan)); font-weight: 900; }
+.brand strong { display: block; font-size: 1.05rem; }
+.brand small { display: block; color: var(--muted); font-size: .78rem; margin-top: 2px; }
+.nav { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.nav a { text-decoration: none; font-weight: 800; font-size: .86rem; padding: 9px 11px; border-radius: 999px; color: var(--muted); }
+.nav a:hover { color: white; background: rgba(255,255,255,.10); }
+.hero { width: min(1180px, calc(100% - 32px)); margin: 0 auto; padding: clamp(46px, 8vw, 92px) 0 38px; display: grid; grid-template-columns: 1.35fr .65fr; gap: 24px; align-items: center; }
+.eyebrow { display: inline-flex; width: fit-content; padding: 8px 12px; border-radius: 999px; margin: 0 0 12px; color: #bfefff; background: rgba(40,215,255,.12); border: 1px solid rgba(40,215,255,.30); font-weight: 900; letter-spacing: .3px; }
+h1, h2, h3 { margin-top: 0; }
+h1 { font-size: clamp(2.35rem, 5vw, 4.9rem); line-height: .95; margin-bottom: 16px; letter-spacing: -2px; }
+.hero-copy p:not(.eyebrow), .section-intro, .section-copy { color: var(--muted); line-height: 1.65; font-size: 1.08rem; }
+.button-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.btn { display: inline-flex; justify-content: center; align-items: center; border: 0; cursor: pointer; text-decoration: none; border-radius: 16px; padding: 13px 18px; font-weight: 900; box-shadow: 0 12px 24px rgba(0,0,0,.22); }
+.primary { background: linear-gradient(135deg, var(--gold), #ff9d3b); color: #15110a; }
+.secondary { background: linear-gradient(135deg, var(--blue), var(--cyan)); color: #fff; }
+.hero-card, .text-panel, .card, .book-card, .project-card, .book-form, .contact-section { border-radius: var(--radius); box-shadow: var(--shadow); }
+.hero-card { background: rgba(255,255,255,.08); border: 1px solid var(--line); padding: 24px; }
+.metric { padding: 15px 0; border-top: 1px solid var(--line); }
+.metric strong { display: block; font-size: 2rem; color: var(--gold); line-height: 1; }
+.metric span { display: block; color: var(--muted); margin-top: 4px; }
+.section { width: min(1180px, calc(100% - 32px)); margin: 0 auto; padding: clamp(42px, 7vw, 78px) 0; }
+.two-column { display: grid; grid-template-columns: .75fr 1.25fr; gap: 24px; align-items: start; }
+h2 { font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1; margin-bottom: 14px; }
+.text-panel { padding: 26px; background: var(--card); color: var(--ink); }
+.text-panel p { color: #40506a; line-height: 1.68; font-weight: 650; }
+.section-heading { margin-bottom: 22px; }
+.card-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.card, .book-card { background: var(--card); color: var(--ink); padding: 22px; }
+.card h3, .book-card h3, .project-card h3 { color: #0e2447; font-size: 1.28rem; margin-bottom: 8px; }
+.card p, .book-card p, .project-card p { color: #44546f; line-height: 1.58; font-weight: 650; }
+.highlight-section { display: grid; grid-template-columns: .9fr 1.1fr; gap: 24px; align-items: center; padding: 34px; border-radius: 32px; background: rgba(255,255,255,.07); border: 1px solid var(--line); }
+.skill-list { display: flex; flex-wrap: wrap; gap: 10px; }
+.skill-list span { padding: 10px 12px; border-radius: 999px; background: rgba(40,215,255,.12); border: 1px solid rgba(40,215,255,.28); font-weight: 850; }
+.book-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.book-card { min-height: 230px; background: linear-gradient(180deg, #ffffff 0%, #f4f8fc 100%); border: 1px solid rgba(18,32,51,.08); }
+.share-section { display: grid; grid-template-columns: .85fr 1.15fr; gap: 24px; align-items: start; }
+.book-form { display: grid; gap: 14px; background: var(--card); color: var(--ink); padding: 24px; }
+.book-form label { display: grid; gap: 7px; color: #1c2e4c; font-weight: 900; }
+.book-form input, .book-form textarea { width: 100%; border: 1px solid #cdd8e6; border-radius: 14px; padding: 12px; font: inherit; color: #122033; }
+.form-note { margin: 0; color: #60708a; font-size: .92rem; }
+.project-card { display: flex; justify-content: space-between; gap: 18px; align-items: center; background: var(--card); color: var(--ink); padding: 24px; }
+.contact-section { background: rgba(255,255,255,.08); border: 1px solid var(--line); padding: 28px; }
+.contact-section a { color: #bfefff; font-weight: 900; }
+.footer { text-align: center; padding: 34px 16px 46px; color: var(--muted); border-top: 1px solid var(--line); }
+.footer strong { color: var(--gold); }
+@media (max-width: 960px) {
+  .site-header { align-items: flex-start; flex-direction: column; }
+  .nav { justify-content: flex-start; }
+  .hero, .two-column, .highlight-section, .share-section { grid-template-columns: 1fr; }
+  .card-grid, .book-grid { grid-template-columns: repeat(2, 1fr); }
+  .project-card { align-items: flex-start; flex-direction: column; }
+}
+@media (max-width: 640px) {
+  .card-grid, .book-grid { grid-template-columns: 1fr; }
+  .brand small { max-width: 230px; }
+  .hero, .section { width: calc(100% - 22px); }
+  h1 { letter-spacing: -1px; }
+}
